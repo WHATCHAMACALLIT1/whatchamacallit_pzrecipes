@@ -1,0 +1,357 @@
+module Base
+{
+    craftRecipe whatchamacallit_MakeMincedMeat
+    {
+        timedAction = SliceMeat_Surface,
+        time = 70,
+        Tags = AnySurfaceCraft;Cooking,
+        category = Cooking,
+        xpAward = Cooking:3,
+        inputs
+        {
+			item 1 tags[base:mallet] mode:keep flags[MayDegradeVeryLight],
+            item 40 [Base.Beef] flags[InheritFoodAge;InheritCooked],
+        }
+        outputs
+        {
+			item 1 Base.MincedMeat,
+        }
+    }
+	
+	craftRecipe whatchamacallit_MakeHotDogWieners
+    {
+        timedAction = SliceMeat_Surface,
+        time = 30,
+        Tags = AnySurfaceCraft;Cooking,
+        category = Cooking,
+        xpAward = Cooking:3,
+        inputs
+        {
+            item 40 [Base.MincedMeat] flags[InheritFoodAge;InheritCooked],
+        }
+        outputs
+        {
+			item 4 Base.Hotdog_single,
+        }
+    }
+	
+	craftRecipe whatchamacallit_MakeSugar
+    {
+        timedAction = MixingBowl,
+        time = 60,
+        Tags = AnySurfaceCraft;Cooking,
+        category = Cooking,
+        xpAward = Cooking:10,
+        inputs
+        {
+            item 1 tags[base:sharpknife;base:meatcleaver] mode:keep flags[IsNotDull;SharpnessCheck],
+            item 1 [Base.Pot;Base.ForgedPot] mode:keep flags[ItemCount],
+            -fluid 1.5 [Water],
+			item 90 [Base.SugarBeet],
+        }
+        outputs
+        {
+            item 1 Base.Sugar,
+        }
+	}
+	
+    craftRecipe whatchamacallit_FireWindshieldMold
+    {
+        time = 20,
+        timedAction = Making_With_Kiln,
+        category = Pottery,
+        Tags = KilnLarge,
+        inputs
+        {
+            item 1 [whatchamacallit.WindshieldMoldUnfired],
+            item 1 tags[base:startfire],
+            item 1 tags[base:log;base:charcoal],
+        }
+        outputs
+        {
+            item 1 whatchamacallit.WindshieldMold,
+        }
+    }
+
+    craftRecipe whatchamacallit_FireWindowMold
+    {
+        time = 20,
+        timedAction = Making_With_Kiln,
+        category = Pottery,
+        Tags = KilnLarge,
+        inputs
+        {
+            item 1 [whatchamacallit.WindowMoldUnfired],
+            item 1 tags[base:startfire],
+            item 1 tags[base:log;base:charcoal],
+        }
+        outputs
+        {
+            item 1 whatchamacallit.WindowMold,
+        }
+    }
+	
+    craftRecipe whatchamacallit_MakeWindshieldMold
+    {
+        timedAction = Craft_PotteryBench,
+        time = 600,
+        Tags = PotteryBench,
+        xpAward = Pottery:90,
+        category = Pottery,
+        inputs
+        {
+            item 24 [Base.Clay],
+            item 1 tags[base:claytool] mode:keep,
+        }
+        outputs
+        {
+            item 1 whatchamacallit.WindshieldMoldUnfired,
+        }
+    }
+
+    craftRecipe whatchamacallit_MakeWindowMold
+    {
+        timedAction = Craft_PotteryBench,
+        time = 300,
+        Tags = PotteryBench,
+        xpAward = Pottery:60,
+        category = Pottery,
+        inputs
+        {
+            item 15 Base.Clay],
+            item 1 tags[base:claytool] mode:keep,
+        }
+        outputs
+        {
+            item 1 whatchamacallit.WindowMoldUnfired,
+        }
+    }
+
+    craftRecipe whatchamacallit_MakeFrontWindow1
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:50,
+        SkillRequired = Glassmaking:6,
+        inputs
+        {
+            item 1 [whatchamacallit.WindowMold] mode:keep,
+            item 5 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.FrontWindow1,
+        }
+    }
+
+    craftRecipe whatchamacallit_MakeRearWindow1
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:50,
+        SkillRequired = Glassmaking:6,
+        inputs
+        {
+            item 1 [whatchamacallit.WindowMold] mode:keep,
+            item 5 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.RearWindow1,
+        }
+    }
+
+    craftRecipe whatchamacallit_MakeFrontWindow2
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:75,
+        SkillRequired = Glassmaking:7,
+        inputs
+        {
+            item 1 [whatchamacallit.WindowMold] mode:keep,
+            item 5 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.FrontWindow2,
+        }
+    }
+
+    craftRecipe whatchamacallit_RearWindow2
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:75,
+        SkillRequired = Glassmaking:7,
+        inputs
+        {
+            item 1 [whatchamacallit.WindowMold] mode:keep,
+            item 5 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.RearWindow2,
+        }
+    }
+	
+    craftRecipe whatchamacallit_MakeFrontWindow3
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:100,
+        SkillRequired = Glassmaking:8,
+        inputs
+        {
+            item 1 [whatchamacallit.WindowMold] mode:keep,
+            item 5 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.FrontWindow3,
+        }
+    }
+
+    craftRecipe whatchamacallit_RearWindow3
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:100,
+        SkillRequired = Glassmaking:8,
+        inputs
+        {
+            item 1 [whatchamacallit.WindowMold] mode:keep,
+            item 5 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.RearWindow3,
+        }
+    }
+
+    craftRecipe whatchamacallit_MakeWindshield1
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:150,
+        SkillRequired = Glassmaking:7,
+        inputs
+        {
+            item 1 [whatchamacallit.WindshieldMold] mode:keep,
+            item 8 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.FrontWindshield1,
+        }
+    }
+
+    craftRecipe whatchamacallit_MakeRearWindshield1
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:150,
+        SkillRequired = Glassmaking:7,
+        inputs
+        {
+            item 1 [whatchamacallit.WindshieldMold] mode:keep,
+            item 8 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.RearWindshield1,
+        }
+    }
+
+    craftRecipe whatchamacallit_MakeFrontWindshield2
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:175,
+        SkillRequired = Glassmaking:8,
+        inputs
+        {
+            item 1 [whatchamacallit.WindshieldMold] mode:keep,
+            item 8 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.Windshield2,
+        }
+    }
+
+    craftRecipe whatchamacallit_RearWindshield2
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:175,
+        SkillRequired = Glassmaking:8,
+        inputs
+        {
+            item 1 [whatchamacallit.WindshieldMold] mode:keep,
+            item 8 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.RearWindshield2,
+        }
+    }
+	
+    craftRecipe whatchamacallit_MakeWindshield3
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:200,
+        SkillRequired = Glassmaking:9,
+        inputs
+        {
+            item 1 [whatchamacallit.WindshieldMold] mode:keep,
+            item 8 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.Windshield,
+        }
+    }
+
+    craftRecipe whatchamacallit_RearWindshield3
+    {
+        time = 120,
+        Tags = AnySurfaceCraft;Glassmaking,
+        category = Glassmaking,
+        NeedToBeLearn = true,
+        xpAward = Glassmaking:200,
+        SkillRequired = Glassmaking:9,
+        inputs
+        {
+            item 1 [whatchamacallit.WindshieldMold] mode:keep,
+            item 8 [Base.CeramicCrucibleWithGlass],
+        }
+        outputs
+        {
+            item 1 Base.RearWindshield3,
+        }
+    }
+}
