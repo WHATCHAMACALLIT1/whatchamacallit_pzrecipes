@@ -1,1 +1,98 @@
+module Base
+{
+    item whatchamacallit.WindshieldMoldUnfired
+    {
+        DisplayCategory = Material,
+        Weight = 9,
+        ItemType = base:normal,
+        Icon = ClayMold_GlassPane_Unfired,
+        StaticModel = MoldGlass_Unfired,
+        WorldStaticModel = MoldGlass_Unfired,
+    }
 
+    item whatchamacallit.WindshieldMold
+    {
+        DisplayCategory = Material,
+        Weight = 9,
+        ItemType = base:normal,
+        Icon = ClayMold_GlassPane_Fired,
+        StaticModel = MoldGlass_Fired,
+        WorldStaticModel = MoldGlass_Fired,
+    }
+
+    item whatchamacallit.WindowMoldUnfired
+    {
+        DisplayCategory = Material,
+        Weight = 9,
+        ItemType = base:normal,
+        Icon = ClayMold_GlassPane_Unfired,
+        StaticModel = MoldGlass_Unfired,
+        WorldStaticModel = MoldGlass_Unfired,
+    }
+
+    item whatchamacallit.WindowMold
+    {
+        DisplayCategory = Material,
+        Weight = ,
+        ItemType = base:normal,
+        Icon = ClayMold_GlassPane_Fired,
+        StaticModel = MoldGlass_Fired,
+        WorldStaticModel = MoldGlass_Fired,
+    }
+
+    item whatchamacallit.PanFat
+    {
+        DisplayCategory = Food,
+        ItemType = base:food,
+        Weight = 0.5,
+        Icon = PanFull,
+        BadInMicrowave = true,
+        DangerousUncooked = true,
+        IsCookable = true,
+        ConditionMax = 10,
+        ReplaceOnUse = Base.Pan,
+        MinutesToCook = 30,
+        MinutesToBurn = 60,
+        DaysFresh = 3,
+        DaysTotallyRotten = 6,
+        HungerChange = -24.0,
+        Calories = 4095.0,
+        Carbohydrates = 0.0,
+        Lipids = 0.0,
+        Proteins = 0.0,
+        Fat = 454.0,
+        StaticModel = EggOmlette_Ground,
+        WorldStaticModel = EggOmlette_Ground,
+        Tags = base:hasmetal,
+        CookingSound = FryingFood,
+        SoundMap = DumpContents EmptyPan,
+    }
+
+    item whatchamacallit.PanFat
+    {
+        DisplayCategory = Food,
+        ItemType = base:food,
+        Weight = 0.5,
+        Icon = FryingPan_Forged_Eggs,
+        BadInMicrowave = true,
+        DangerousUncooked = true,
+        IsCookable = true,
+        ConditionMax = 10,
+        ReplaceOnUse = Base.PanForged,
+        MinutesToCook = 30,
+        MinutesToBurn = 60,
+        DaysFresh = 3,
+        DaysTotallyRotten = 6,
+        HungerChange = -24.0,
+        Calories = 4095.0,
+        Carbohydrates = 0.0,
+        Lipids = 0.0,
+        Proteins = 0.0,
+        Fat = 454.0,
+        StaticModel = EggOmlette_Ground,
+        WorldStaticModel = EggOmletteForged,
+        Tags = base:hasmetal,
+        CookingSound = FryingFood,
+        SoundMap = DumpContents EmptyPan,
+    }
+}
