@@ -1,4 +1,4 @@
-module Base
+module whatchamacallit
 {
 
 /* COOKING RECIPES */
@@ -68,7 +68,7 @@ module Base
         inputs
         {
             item 120 [Base.Pork] flags[IsUncookedFoodItem],
-            item 1 [Base.Pan;Base.PanForged],
+            item 1 [Base.Pan;Base.PanForged] mappers[panType],
             item 1 tags[Base:SharpKnife;Base:MeatCleaver] mode:keep flags[IsNotDull;SharpnessCheck],
         }
         outputs
@@ -90,13 +90,13 @@ module Base
         category = Cooking,
         inputs
         {
-            item 24 [whatchamacallit.PanFat;whatchamacallit.PanFatForged] flags[IsCookedFoodItem]
-            item 1 [Base.EmptyJar,Base.JarCrafted] mode:keep,
+            item 24 [whatchamacallit.PanFat;whatchamacallit.PanFatForged] mappers[panType] flags[IsCookedFoodItem],
+            item 1 [Base.EmptyJar;Base.JarCrafted] mode:keep,
         }
         outputs
         {
-            item 1 mapper:panType,
             item 1 Base.Lard,
+            item 1 mapper:panType,
         }
         itemMapper panType
         {
@@ -310,7 +310,7 @@ module Base
         }
         outputs
         {
-            item 1 Base.FrontWindshield1,
+            item 1 Base.Windshield1,
         }
     }
 
@@ -333,7 +333,7 @@ module Base
         }
     }
 
-    craftRecipe whatchamacallit_MakeFrontWindshield2
+    craftRecipe whatchamacallit_MakeWindshield2
     {
         time = 120,
         Tags = AnySurfaceCraft;Glassmaking,
@@ -386,7 +386,7 @@ module Base
         }
         outputs
         {
-            item 1 Base.Windshield,
+            item 1 Base.Windshield3,
         }
     }
 

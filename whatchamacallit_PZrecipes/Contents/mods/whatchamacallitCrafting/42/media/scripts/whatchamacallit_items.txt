@@ -1,6 +1,6 @@
-module Base
+module whatchamacallit
 {
-    item whatchamacallit.WindshieldMoldUnfired
+    item WindshieldMoldUnfired
     {
         DisplayCategory = Material,
         Weight = 9,
@@ -10,7 +10,7 @@ module Base
         WorldStaticModel = MoldGlass_Unfired,
     }
 
-    item whatchamacallit.WindshieldMold
+    item WindshieldMold
     {
         DisplayCategory = Material,
         Weight = 9,
@@ -20,27 +20,27 @@ module Base
         WorldStaticModel = MoldGlass_Fired,
     }
 
-    item whatchamacallit.WindowMoldUnfired
+    item WindowMoldUnfired
     {
         DisplayCategory = Material,
-        Weight = 9,
+        Weight = 5,
         ItemType = base:normal,
         Icon = ClayMold_GlassPane_Unfired,
         StaticModel = MoldGlass_Unfired,
         WorldStaticModel = MoldGlass_Unfired,
     }
 
-    item whatchamacallit.WindowMold
+    item WindowMold
     {
         DisplayCategory = Material,
-        Weight = ,
+        Weight = 5,
         ItemType = base:normal,
         Icon = ClayMold_GlassPane_Fired,
         StaticModel = MoldGlass_Fired,
         WorldStaticModel = MoldGlass_Fired,
     }
 
-    item whatchamacallit.PanFat
+    item PanFat
     {
         DisplayCategory = Food,
         ItemType = base:food,
@@ -68,7 +68,7 @@ module Base
         SoundMap = DumpContents EmptyPan,
     }
 
-    item whatchamacallit.PanFat
+    item PanFatForged
     {
         DisplayCategory = Food,
         ItemType = base:food,
